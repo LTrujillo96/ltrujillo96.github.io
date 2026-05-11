@@ -1353,19 +1353,27 @@
       </a>
 
       <ul class="nav-links" id="nav-links">
-        <li><a href="#hero">Inicio</a></li>
-        <li><a href="#about">Sobre mí</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#projects">Proyectos</a></li>
-        <li><a href="#certifications">Certs</a></li>
-        <li><a href="#tryhackme">TryHackMe</a></li>
-        <li><a href="#contact">Contacto</a></li>
+        <li><a href="#hero" data-i18n="nav-home">Inicio</a></li>
+        <li><a href="#about" data-i18n="nav-about">Sobre mí</a></li>
+        <li><a href="#skills" data-i18n="nav-skills">Skills</a></li>
+        <li><a href="#projects" data-i18n="nav-projects">Proyectos</a></li>
+        <li><a href="#certifications" data-i18n="nav-certs">Certs</a></li>
+        <li><a href="#tryhackme" data-i18n="nav-thm">TryHackMe</a></li>
+        <li><a href="#contact" data-i18n="nav-contact">Contacto</a></li>
         <li>
           <a href="Luis_Trujillo_CV_Colombia_2026.pdf" target="_blank" class="btn btn-primary nav-cta" id="download-cv">
-            <i class="fas fa-download"></i> Descargar CV
+            <i class="fas fa-download"></i> <span data-i18n="btn-cv">Descargar CV</span>
           </a>
         </li>
       </ul>
+
+      <!-- Language toggle -->
+      <button id="lang-toggle" onclick="toggleLang()" aria-label="Switch language"
+        style="background:transparent;border:1.5px solid var(--accent-green);color:var(--accent-green);
+               border-radius:6px;padding:7px 14px;font-family:var(--font-jetbrains);font-size:.8rem;
+               cursor:pointer;transition:all .3s;letter-spacing:1px;margin-right:8px;">
+        🇺🇸 EN
+      </button>
 
       <div class="hamburger" id="hamburger">
         <span></span><span></span><span></span>
@@ -1400,14 +1408,14 @@
 
       <!-- Text -->
       <div class="hero-content fade-in">
-        <span class="hero-tag">⚡ Available for LATAM Remote Positions</span>
+        <span class="hero-tag"><span data-i18n="hero-tag">⚡ Disponible para posiciones remotas LATAM</span></span>
 
         <h1 class="hero-name">
           Luis Alfonso<br /><span class="highlight">Trujillo Vargas</span>
         </h1>
 
         <div class="hero-typing-wrap">
-          <span class="prompt">$ role=&quot;</span>
+          <span class="prompt" data-i18n="hero-prompt">$ role=&quot;</span>
           <span id="typing-text"></span>
           <span class="prompt">&quot;</span>
           <span class="typing-cursor"></span>
@@ -1417,17 +1425,15 @@
           <span class="badge">eJPT v2 Certified</span>
           <span class="badge">Cisco Ethical Hacker</span>
           <span class="badge">TryHackMe Top 7%</span><br /><br />
-          Analista de ciberseguridad junior con formación técnica verificable, labs reales
-          y 3 años de experiencia internacional. Especializado en pentesting, análisis
-          defensivo y respuesta a incidentes.
+          <span data-i18n="hero-desc">Analista de ciberseguridad junior con formación técnica verificable, labs reales y 3 años de experiencia internacional. Especializado en pentesting, análisis defensivo y respuesta a incidentes.</span>
         </p>
 
         <div class="hero-btns">
           <a href="#projects" class="btn btn-primary">
-            <i class="fas fa-terminal"></i> Ver Proyectos
+            <i class="fas fa-terminal"></i> <span data-i18n="hero-btn1">Ver Proyectos</span>
           </a>
           <a href="#contact" class="btn btn-secondary">
-            <i class="fas fa-paper-plane"></i> Contactar
+            <i class="fas fa-paper-plane"></i> <span data-i18n="hero-btn2">Contactar</span>
           </a>
         </div>
 
@@ -1450,7 +1456,7 @@
 
     <div class="scroll-indicator">
       <i class="fas fa-chevron-down"></i>
-      <span>scroll</span>
+      <span data-i18n="scroll-lbl">scroll</span>
     </div>
   </section>
 
@@ -1460,8 +1466,8 @@
   <section id="about">
     <div class="container">
       <div class="fade-in">
-        <h2 class="section-title">Sobre <span>Mí</span></h2>
-        <p class="section-subtitle">about me</p>
+        <h2 class="section-title" data-i18n="about-title">Sobre <span>Mí</span></h2>
+        <p class="section-subtitle" data-i18n="about-sub">about me</p>
       </div>
 
       <div class="about-grid">
@@ -1469,19 +1475,16 @@
         <div class="fade-in">
           <div class="about-text">
             <p>
-              Soy <strong>Luis Alfonso Trujillo Vargas</strong>, analista de ciberseguridad junior
-              oriundo de Cali, Colombia. Mi trayectoria combina una sólida base académica en
-              Negocios Internacionales con 3 años de experiencia laboral real en Australia —
-              donde desarrollé disciplina profesional, inglés C1 y visión global.
+              <span data-i18n="about-p1">Soy <strong>Luis Alfonso Trujillo Vargas</strong>, analista de ciberseguridad junior oriundo de Cali, Colombia.</span> <span data-i18n="about-p1b">Mi trayectoria combina una sólida base académica en Negocios Internacionales con 3 años de experiencia laboral real en Australia — donde desarrollé disciplina profesional, inglés C1 y visión global.</span>
             </p>
             <p>
-              Mi viraje hacia la ciberseguridad fue deliberado y acelerado: bootcamp intensivo,
+              <span data-i18n="about-p2">Mi viraje hacia la ciberseguridad fue deliberado y acelerado: bootcamp intensivo,
               plataformas prácticas como TryHackMe, certificaciones de INE Security y Cisco,
               y laboratorios reales que abarcan desde <strong>pentesting ofensivo</strong> hasta
               <strong>análisis forense digital</strong> y <strong>respuesta a incidentes ISO 27035</strong>.
             </p>
             <p>
-              No soy un recién egresado con conocimiento teórico — soy alguien que ha ejecutado
+              <span data-i18n="about-p3">No soy un recién egresado con conocimiento teórico — soy alguien que ha ejecutado
               exploits reales en entornos controlados, documentado hallazgos en formato profesional
               y construido conciencia de seguridad defensiva desde la perspectiva del atacante.
             </p>
@@ -1491,15 +1494,15 @@
           <div class="stats-row">
             <div class="stat-card">
               <span class="stat-number" data-target="14">0</span>
-              <span class="stat-label">Labs completados</span>
+              <span class="stat-label" data-i18n="stat-labs">Labs completados</span>
             </div>
             <div class="stat-card">
               <span class="stat-number" data-target="8">0</span>
-              <span class="stat-label">Certificaciones</span>
+              <span class="stat-label" data-i18n="stat-certs">Certificaciones</span>
             </div>
             <div class="stat-card">
               <span class="stat-number" data-target="3">0</span>
-              <span class="stat-label">Años int'l</span>
+              <span class="stat-label" data-i18n="stat-years">Años int'l</span>
             </div>
           </div>
         </div>
@@ -1509,37 +1512,37 @@
           <div class="timeline">
             <div class="timeline-item">
               <div class="timeline-year">2021</div>
-              <div class="timeline-event">Graduado en Negocios Internacionales</div>
-              <div class="timeline-detail">Universidad, Colombia — base estratégica y global</div>
+              <div class="timeline-event" data-i18n="tl-1">Graduado en Negocios Internacionales</div>
+              <div class="timeline-detail" data-i18n="tl-1d">Universidad, Colombia — base estratégica y global</div>
             </div>
             <div class="timeline-item">
               <div class="timeline-year">2022</div>
-              <div class="timeline-event">Experiencia laboral internacional · Australia</div>
-              <div class="timeline-detail">3 años · inglés C1 · madurez profesional</div>
+              <div class="timeline-event" data-i18n="tl-2">Experiencia laboral internacional · Australia</div>
+              <div class="timeline-detail" data-i18n="tl-2d">3 años · inglés C1 · madurez profesional</div>
             </div>
             <div class="timeline-item">
               <div class="timeline-year">2024</div>
-              <div class="timeline-event">Bootcamp Henry + inicio formación cyber</div>
-              <div class="timeline-detail">Full stack / fundamentos de ciberseguridad</div>
+              <div class="timeline-event" data-i18n="tl-3">Bootcamp Henry + inicio formación cyber</div>
+              <div class="timeline-detail" data-i18n="tl-3d">Full stack / fundamentos de ciberseguridad</div>
             </div>
             <div class="timeline-item">
               <div class="timeline-year">2024</div>
-              <div class="timeline-event">TryHackMe Pre-Security Path completado</div>
+              <div class="timeline-event" data-i18n="tl-4">TryHackMe Pre-Security Path completado</div>
               <div class="timeline-detail">Networking, Linux, Web fundamentals (Ago 2024)</div>
             </div>
             <div class="timeline-item">
               <div class="timeline-year">2025</div>
-              <div class="timeline-event">Cisco CCST Cybersecurity + Career Path</div>
-              <div class="timeline-detail">SOC fundamentals · Junior Analyst track</div>
+              <div class="timeline-event" data-i18n="tl-5">Cisco CCST Cybersecurity + Career Path</div>
+              <div class="timeline-detail" data-i18n="tl-5d">SOC fundamentals · Junior Analyst track</div>
             </div>
             <div class="timeline-item">
               <div class="timeline-year">2026</div>
-              <div class="timeline-event">eJPT v2 Certified — INE Security ⭐</div>
+              <div class="timeline-event" data-i18n="tl-6">eJPT v2 Certified — INE Security ⭐</div>
               <div class="timeline-detail">Penetration Testing Junior · Enero 2026</div>
             </div>
             <div class="timeline-item">
               <div class="timeline-year">2026</div>
-              <div class="timeline-event">Cisco Ethical Hacker Certified</div>
+              <div class="timeline-event" data-i18n="tl-7">Cisco Ethical Hacker Certified</div>
               <div class="timeline-detail">Ethical hacking methodology · Febrero 2026</div>
             </div>
           </div>
@@ -1554,8 +1557,8 @@
   <section id="skills">
     <div class="container">
       <div class="fade-in">
-        <h2 class="section-title">Skills <span>Técnicas</span></h2>
-        <p class="section-subtitle">technical skills</p>
+        <h2 class="section-title" data-i18n="skills-title">Skills <span>Técnicas</span></h2>
+        <p class="section-subtitle" data-i18n="skills-sub">technical skills</p>
       </div>
 
       <div class="skills-grid fade-in">
@@ -1640,7 +1643,7 @@
 
       <!-- Tool badges -->
       <div class="fade-in">
-        <p class="tools-section-title">// HERRAMIENTAS &amp; TECNOLOGÍAS</p>
+        <p class="tools-section-title" data-i18n="tools-title">// HERRAMIENTAS &amp; TECNOLOGÍAS</p>
         <div class="tools-grid">
           <span class="tool-badge"><i class="fas fa-network-wired"></i> Nmap</span>
           <span class="tool-badge"><i class="fas fa-dragon"></i> Metasploit</span>
@@ -1669,8 +1672,8 @@
   <section id="projects">
     <div class="container">
       <div class="fade-in">
-        <h2 class="section-title"><span>Proyectos</span> de Lab</h2>
-        <p class="section-subtitle">lab projects &amp; writeups</p>
+        <h2 class="section-title" data-i18n="proj-title"><span>Proyectos</span> de Lab</h2>
+        <p class="section-subtitle" data-i18n="proj-sub">lab projects &amp; writeups</p>
       </div>
 
       <div class="projects-grid">
@@ -1690,7 +1693,7 @@
             </div>
           </div>
           <div class="project-body">
-            <p class="project-desc">
+            <p class="project-desc" data-i18n="p1-desc">
               Evaluación completa de un entorno vulnerable deliberadamente. Se realizó enumeración
               de servicios, identificación de vectores de ataque, explotación de la backdoor VSFTPD
               2.3.4 y obtención de shell root remota. Documentación de hallazgos con CVSS scoring y
@@ -1718,13 +1721,12 @@
               </div>
             </div>
             <div class="project-result">
-              <i class="fas fa-check-circle"></i>
-              Shell root remota obtenida via CVE-2011-2523 · CVSS 10.0
+              <i class="fas fa-check-circle"></i> <span data-i18n="p1-result">Shell root remota obtenida via CVE-2011-2523 · CVSS 10.0</span>
             </div>
           </div>
           <div class="project-footer">
             <button class="btn btn-primary" onclick="openModal('modal-p1')">
-              <i class="fas fa-file-alt"></i> Ver Writeup
+              <i class="fas fa-file-alt"></i> <span data-i18n="btn-writeup">Ver Writeup</span>
             </button>
             <a href="https://github.com/LTrujillo96" target="_blank" class="btn btn-secondary">
               <i class="fab fa-github"></i> GitHub
@@ -1748,7 +1750,7 @@
             </div>
           </div>
           <div class="project-body">
-            <p class="project-desc">
+            <p class="project-desc" data-i18n="p2-desc">
               Auditoría de aplicación web vulnerable basada en OWASP Top 10. Fuzzing de directorios,
               inyección SQL para bypass de autenticación, Stored XSS en formularios de usuario y
               análisis de cabeceras HTTP. Reportadas 6 vulnerabilidades con severidad y remediación.
@@ -1772,8 +1774,7 @@
               </div>
             </div>
             <div class="project-result">
-              <i class="fas fa-check-circle"></i>
-              SQLi + Stored XSS demostrados · Reporte OWASP con remediación
+              <i class="fas fa-check-circle"></i> <span data-i18n="p2-result">SQLi + Stored XSS demostrados · Reporte OWASP con remediación</span>
             </div>
           </div>
           <div class="project-footer">
@@ -1801,7 +1802,7 @@
             </div>
           </div>
           <div class="project-body">
-            <p class="project-desc">
+            <p class="project-desc" data-i18n="p3-desc">
               Análisis forense de imagen de dispositivo Android en caso simulado de amenaza interna.
               Recuperación de archivos eliminados, análisis de comunicaciones cifradas, construcción
               de línea de tiempo del ataque y generación de cadena de custodia digital. Metodología
@@ -1826,8 +1827,7 @@
               </div>
             </div>
             <div class="project-result">
-              <i class="fas fa-check-circle"></i>
-              Cadena de ataque insider reconstruida completa · 14 evidencias
+              <i class="fas fa-check-circle"></i> <span data-i18n="p3-result">Cadena de ataque insider reconstruida completa · 14 evidencias</span>
             </div>
           </div>
           <div class="project-footer">
@@ -1855,7 +1855,7 @@
             </div>
           </div>
           <div class="project-body">
-            <p class="project-desc">
+            <p class="project-desc" data-i18n="p4-desc">
               Auditoría de plan de respuesta a incidentes para organización ficticia víctima de
               ataque ransomware. Evaluación de las 6 fases ISO 27035, identificación de brechas
               críticas, análisis de logs SIEM y generación de reporte ejecutivo con roadmap de
@@ -1881,8 +1881,7 @@
               </div>
             </div>
             <div class="project-result">
-              <i class="fas fa-check-circle"></i>
-              Plan IR auditado con 6 remediaciones ejecutivas documentadas
+              <i class="fas fa-check-circle"></i> <span data-i18n="p4-result">Plan IR auditado con 6 remediaciones ejecutivas documentadas</span>
             </div>
           </div>
           <div class="project-footer">
@@ -1905,8 +1904,8 @@
   <section id="certifications">
     <div class="container">
       <div class="fade-in">
-        <h2 class="section-title"><span>Certificaciones</span></h2>
-        <p class="section-subtitle">verified credentials</p>
+        <h2 class="section-title" data-i18n="certs-title"><span>Certificaciones</span></h2>
+        <p class="section-subtitle" data-i18n="certs-sub">verified credentials</p>
       </div>
 
       <div class="certs-grid fade-in">
@@ -2028,8 +2027,8 @@
   <section id="tryhackme">
     <div class="container">
       <div class="fade-in">
-        <h2 class="section-title">Try<span>HackMe</span> Stats</h2>
-        <p class="section-subtitle">platform activity</p>
+        <h2 class="section-title" data-i18n="thm-title">Try<span>HackMe</span> Stats</h2>
+        <p class="section-subtitle" data-i18n="thm-sub">platform activity</p>
       </div>
 
       <div class="thm-dashboard fade-in">
@@ -2052,7 +2051,7 @@
             />
           </div>
           <p style="font-family:var(--font-jetbrains);font-size:.7rem;color:var(--text-secondary);margin-top:4px;">
-            ↻ Se actualiza automáticamente con tu progreso real
+            <span data-i18n="thm-update">↻ Se actualiza automáticamente con tu progreso real</span>
           </p>
 
           <a href="https://tryhackme.com/p/luisvargas.truji" target="_blank" class="btn btn-primary" style="width:100%; justify-content:center; margin-top:12px;">
@@ -2136,18 +2135,16 @@
   <section id="contact">
     <div class="container">
       <div class="fade-in">
-        <h2 class="section-title"><span>Contacto</span></h2>
-        <p class="section-subtitle">get in touch</p>
+        <h2 class="section-title" data-i18n="contact-title"><span>Contacto</span></h2>
+        <p class="section-subtitle" data-i18n="contact-sub">get in touch</p>
       </div>
 
       <div class="contact-grid fade-in">
         <!-- Info -->
         <div class="contact-info">
-          <h3>¿Hablamos?</h3>
+          <h3 data-i18n="contact-h3">¿Hablamos?</h3>
           <p>
-            Estoy disponible para posiciones junior en <strong style="color:var(--accent-green)">Cali, Colombia</strong>
-            y modalidad remota para toda <strong style="color:var(--accent-green)">LATAM</strong>.
-            También abierto a freelance, CTFs colaborativos y mentorías.
+            <span data-i18n="contact-p">Estoy disponible para posiciones junior en <strong style="color:var(--accent-green)">Cali, Colombia</strong> y modalidad remota para toda <strong style="color:var(--accent-green)">LATAM</strong>. También abierto a freelance, CTFs colaborativos y mentorías.</span>
           </p>
 
           <div class="contact-links">
@@ -2183,7 +2180,7 @@
 
           <div style="margin-top:28px;">
             <a href="Luis_Trujillo_CV_Colombia_2026.pdf" target="_blank" class="btn btn-primary" id="download-cv-2">
-              <i class="fas fa-download"></i> Descargar CV
+              <i class="fas fa-download"></i> <span data-i18n="btn-cv">Descargar CV</span>
             </a>
           </div>
         </div>
@@ -2192,23 +2189,23 @@
         <div>
           <form class="contact-form" id="contact-form" onsubmit="handleFormSubmit(event)">
             <div class="form-group">
-              <label for="name">// NOMBRE</label>
-              <input type="text" id="name" name="name" placeholder="Tu nombre completo" required />
+              <label for="name" data-i18n="form-name">// NOMBRE</label>
+              <input type="text" id="name" name="name" data-i18n-ph="ph-name" placeholder="Tu nombre completo" required />
             </div>
             <div class="form-group">
-              <label for="email">// EMAIL</label>
+              <label for="email" data-i18n="form-email">// EMAIL</label>
               <input type="email" id="email" name="email" placeholder="tu@email.com" required />
             </div>
             <div class="form-group">
-              <label for="subject">// ASUNTO</label>
-              <input type="text" id="subject" name="subject" placeholder="Ej: Oportunidad laboral · Consulta" required />
+              <label for="subject" data-i18n="form-subject">// ASUNTO</label>
+              <input type="text" id="subject" name="subject" data-i18n-ph="ph-subject" placeholder="Ej: Oportunidad laboral · Consulta" required />
             </div>
             <div class="form-group">
-              <label for="message">// MENSAJE</label>
-              <textarea id="message" name="message" placeholder="Escribe tu mensaje aquí..." required></textarea>
+              <label for="message" data-i18n="form-message">// MENSAJE</label>
+              <textarea id="message" name="message" data-i18n-ph="ph-message" placeholder="Escribe tu mensaje aquí..." required></textarea>
             </div>
             <button type="submit" class="btn btn-primary">
-              <i class="fas fa-paper-plane"></i> Enviar Mensaje
+              <i class="fas fa-paper-plane"></i> <span data-i18n="btn-send">Enviar Mensaje</span>
             </button>
             <p class="form-status" id="form-status"></p>
           </form>
@@ -2224,8 +2221,8 @@
     <div class="container">
       <div class="footer-logo">LT_CYBER<span style="color:var(--text-secondary)">_</span></div>
       <div class="footer-text">
-        Luis Alfonso Trujillo Vargas · Junior Cybersecurity Analyst<br/>
-        Cali, Colombia · Disponible remoto LATAM
+        <span data-i18n="footer-name">Luis Alfonso Trujillo Vargas · Junior Cybersecurity Analyst</span><br/>
+        <span data-i18n="footer-loc">Cali, Colombia · Disponible remoto LATAM</span>
       </div>
       <div class="footer-socials">
         <a href="https://www.linkedin.com/in/luis-trujillo-14269b210" target="_blank"><i class="fab fa-linkedin-in"></i></a>
@@ -2691,6 +2688,193 @@
           ? 'var(--accent-green)' : '';
       });
     });
+
+    /* ═══════════════════════════════════════════════
+       i18n — Bilingual ES / EN
+    ═══════════════════════════════════════════════ */
+    let currentLang = 'es';
+
+    const translations = {
+      es: {
+        'nav-home':    'Inicio',
+        'nav-about':   'Sobre mí',
+        'nav-skills':  'Skills',
+        'nav-projects':'Proyectos',
+        'nav-certs':   'Certs',
+        'nav-thm':     'TryHackMe',
+        'nav-contact': 'Contacto',
+        'nav-cv':      'Descargar CV',
+        'btn-cv':      'Descargar CV',
+        'btn-send':    'Enviar Mensaje',
+        'btn-writeup': 'Ver Writeup',
+        'scroll-lbl':  'scroll',
+        'hero-tag':    '⚡ Disponible para posiciones remotas LATAM',
+        'hero-prompt': '$ role="',
+        'hero-desc':   'Analista de ciberseguridad junior con formación técnica verificable, labs reales y 3 años de experiencia internacional. Especializado en pentesting, análisis defensivo y respuesta a incidentes.',
+        'hero-btn1':   'Ver Proyectos',
+        'hero-btn2':   'Contactar',
+        'about-title': 'Sobre <span>Mí</span>',
+        'about-sub':   'about me',
+        'about-p1':    'Soy <strong>Luis Alfonso Trujillo Vargas</strong>, analista de ciberseguridad junior oriundo de Cali, Colombia.',
+        'about-p1b':   'Mi trayectoria combina una sólida base académica en Negocios Internacionales con 3 años de experiencia laboral real en Australia — donde desarrollé disciplina profesional, inglés C1 y visión global.',
+        'about-p2':    'Mi viraje hacia la ciberseguridad fue deliberado y acelerado: bootcamp intensivo, plataformas prácticas como TryHackMe, certificaciones de INE Security y Cisco, y laboratorios reales que abarcan desde <strong>pentesting ofensivo</strong> hasta <strong>análisis forense digital</strong> y <strong>respuesta a incidentes ISO 27035</strong>.',
+        'about-p3':    'No soy un recién egresado con conocimiento teórico — soy alguien que ha ejecutado exploits reales en entornos controlados, documentado hallazgos en formato profesional y construido conciencia de seguridad defensiva desde la perspectiva del atacante.',
+        'stat-labs':   'Labs completados',
+        'stat-certs':  'Certificaciones',
+        'stat-years':  "Años int'l",
+        'tl-1':  'Graduado en Negocios Internacionales',
+        'tl-1d': 'Universidad, Colombia — base estratégica y global',
+        'tl-2':  'Experiencia laboral internacional · Australia',
+        'tl-2d': '3 años · inglés C1 · madurez profesional',
+        'tl-3':  'Bootcamp Henry + inicio formación cyber',
+        'tl-3d': 'Full stack / fundamentos de ciberseguridad',
+        'tl-4':  'TryHackMe Pre-Security Path completado',
+        'tl-5':  'Cisco CCST Cybersecurity + Career Path',
+        'tl-5d': 'SOC fundamentals · Junior Analyst track',
+        'tl-6':  'eJPT v2 Certified — INE Security ⭐',
+        'tl-7':  'Cisco Ethical Hacker Certified',
+        'skills-title': 'Skills <span>Técnicas</span>',
+        'skills-sub':   'technical skills',
+        'tools-title':  '// HERRAMIENTAS &amp; TECNOLOGÍAS',
+        'proj-title': '<span>Proyectos</span> de Lab',
+        'proj-sub':   'lab projects &amp; writeups',
+        'p1-desc': 'Evaluación completa de un entorno vulnerable deliberadamente. Se realizó enumeración de servicios, identificación de vectores de ataque, explotación de la backdoor VSFTPD 2.3.4 y obtención de shell root remota. Documentación de hallazgos con CVSS scoring y plan de remediación.',
+        'p2-desc': 'Auditoría de aplicación web vulnerable basada en OWASP Top 10. Fuzzing de directorios, inyección SQL para bypass de autenticación, Stored XSS en formularios de usuario y análisis de cabeceras HTTP. Reportadas 6 vulnerabilidades con severidad y remediación.',
+        'p3-desc': 'Análisis forense de imagen de dispositivo Android en caso simulado de amenaza interna. Recuperación de archivos eliminados, análisis de comunicaciones cifradas, construcción de línea de tiempo del ataque y generación de cadena de custodia digital. Metodología alineada a estándares NIST SP 800-101.',
+        'p4-desc': 'Auditoría de plan de respuesta a incidentes para organización ficticia víctima de ataque ransomware. Evaluación de las 6 fases ISO 27035, identificación de brechas críticas, análisis de logs SIEM y generación de reporte ejecutivo con roadmap de mejoras priorizadas.',
+        'p1-result': 'Shell root remota obtenida via CVE-2011-2523 · CVSS 10.0',
+        'p2-result': 'SQLi + Stored XSS demostrados · Reporte OWASP con remediación',
+        'p3-result': 'Cadena de ataque insider reconstruida completa · 14 evidencias',
+        'p4-result': 'Plan IR auditado con 6 remediaciones ejecutivas documentadas',
+        'certs-title': '<span>Certificaciones</span>',
+        'certs-sub':   'verified credentials',
+        'thm-title':   'Try<span>HackMe</span> Stats',
+        'thm-sub':     'platform activity',
+        'thm-update':  '↻ Se actualiza automáticamente con tu progreso real',
+        'contact-title': '<span>Contacto</span>',
+        'contact-sub':   'get in touch',
+        'contact-h3':    '¿Hablamos?',
+        'contact-p':     'Estoy disponible para posiciones junior en <strong style="color:var(--accent-green)">Cali, Colombia</strong> y modalidad remota para toda <strong style="color:var(--accent-green)">LATAM</strong>. También abierto a freelance, CTFs colaborativos y mentorías.',
+        'form-name':    '// NOMBRE',
+        'form-email':   '// EMAIL',
+        'form-subject': '// ASUNTO',
+        'form-message': '// MENSAJE',
+        'ph-name':    'Tu nombre completo',
+        'ph-subject': 'Ej: Oportunidad laboral · Consulta',
+        'ph-message': 'Escribe tu mensaje aquí...',
+        'footer-name': 'Luis Alfonso Trujillo Vargas · Junior Cybersecurity Analyst',
+        'footer-loc':  'Cali, Colombia · Disponible remoto LATAM',
+      },
+      en: {
+        'nav-home':    'Home',
+        'nav-about':   'About',
+        'nav-skills':  'Skills',
+        'nav-projects':'Projects',
+        'nav-certs':   'Certs',
+        'nav-thm':     'TryHackMe',
+        'nav-contact': 'Contact',
+        'nav-cv':      'Download CV',
+        'btn-cv':      'Download CV',
+        'btn-send':    'Send Message',
+        'btn-writeup': 'View Writeup',
+        'scroll-lbl':  'scroll',
+        'hero-tag':    '⚡ Available for Remote Positions — LATAM / AU / US',
+        'hero-prompt': '$ role="',
+        'hero-desc':   'Junior cybersecurity analyst with verifiable technical training, real lab experience and 3 years of international professional background. Specialized in penetration testing, defensive analysis and incident response.',
+        'hero-btn1':   'View Projects',
+        'hero-btn2':   'Contact Me',
+        'about-title': 'About <span>Me</span>',
+        'about-sub':   'about me',
+        'about-p1':    'I\'m <strong>Luis Alfonso Trujillo Vargas</strong>, a junior cybersecurity analyst from Cali, Colombia.',
+        'about-p1b':   'My background combines a solid academic foundation in International Business with 3 years of real work experience in Australia — where I developed professional discipline, C1 English proficiency and a global mindset.',
+        'about-p2':    'My shift into cybersecurity was deliberate and accelerated: intensive bootcamp, hands-on platforms like TryHackMe, INE Security and Cisco certifications, and real labs covering everything from <strong>offensive pentesting</strong> to <strong>digital forensics</strong> and <strong>ISO 27035 incident response</strong>.',
+        'about-p3':    'I\'m not a fresh graduate with only theoretical knowledge — I\'m someone who has executed real exploits in controlled environments, documented findings in a professional format and built defensive security awareness from the attacker\'s perspective.',
+        'stat-labs':   'Labs completed',
+        'stat-certs':  'Certifications',
+        'stat-years':  "Int'l years",
+        'tl-1':  'B.S. in International Business',
+        'tl-1d': 'Universidad del Magdalena, Colombia',
+        'tl-2':  'International Work Experience · Australia',
+        'tl-2d': '3 years · C1 English · professional growth',
+        'tl-3':  'Henry Bootcamp + Cybersecurity Training',
+        'tl-3d': 'Full stack fundamentals + cybersecurity',
+        'tl-4':  'TryHackMe Pre-Security Path Completed',
+        'tl-5':  'Cisco CCST Cybersecurity + Career Path',
+        'tl-5d': 'SOC fundamentals · Junior Analyst track',
+        'tl-6':  'eJPT v2 Certified — INE Security ⭐',
+        'tl-7':  'Cisco Ethical Hacker Certified',
+        'skills-title': '<span>Technical</span> Skills',
+        'skills-sub':   'technical skills',
+        'tools-title':  '// TOOLS &amp; TECHNOLOGIES',
+        'proj-title': 'Lab <span>Projects</span>',
+        'proj-sub':   'lab projects &amp; writeups',
+        'p1-desc': 'Full penetration test against a deliberately vulnerable environment. Performed service enumeration, attack vector identification, exploitation of the VSFTPD 2.3.4 backdoor and obtained a remote root shell. Findings documented with CVSS scoring and remediation plan.',
+        'p2-desc': 'Web application security audit based on the OWASP Top 10 framework. Directory fuzzing, SQL injection for authentication bypass, Stored XSS on user forms and HTTP header analysis. Reported 6 vulnerabilities with severity ratings and remediation guidance.',
+        'p3-desc': 'Forensic analysis of an Android device image in a simulated insider threat case. Recovered deleted files, analyzed encrypted communications, constructed the attack timeline and generated a digital chain of custody. Methodology aligned with NIST SP 800-101.',
+        'p4-desc': 'Incident response plan audit for a fictional organization hit by a ransomware attack. Evaluated all 6 ISO 27035 phases, identified critical gaps, analyzed SIEM logs and produced an executive report with a prioritized improvement roadmap.',
+        'p1-result': 'Remote root shell obtained via CVE-2011-2523 · CVSS 10.0',
+        'p2-result': 'SQLi + Stored XSS demonstrated · OWASP report with remediation',
+        'p3-result': 'Full insider attack chain reconstructed · 14 evidence items',
+        'p4-result': 'IR plan audited with 6 executive remediation actions documented',
+        'certs-title': '<span>Certifications</span>',
+        'certs-sub':   'verified credentials',
+        'thm-title':   'Try<span>HackMe</span> Stats',
+        'thm-sub':     'platform activity',
+        'thm-update':  '↻ Updates automatically with your real progress',
+        'contact-title': '<span>Contact</span>',
+        'contact-sub':   'get in touch',
+        'contact-h3':    "Let's talk?",
+        'contact-p':     'Available for junior positions in <strong style="color:var(--accent-green)">Cali, Colombia</strong> and remote roles across <strong style="color:var(--accent-green)">LATAM, AU & US</strong>. Also open to freelance work, collaborative CTFs and mentoring.',
+        'form-name':    '// NAME',
+        'form-email':   '// EMAIL',
+        'form-subject': '// SUBJECT',
+        'form-message': '// MESSAGE',
+        'ph-name':    'Your full name',
+        'ph-subject': 'e.g. Job opportunity · Question',
+        'ph-message': 'Write your message here...',
+        'footer-name': 'Luis Alfonso Trujillo Vargas · Junior Cybersecurity Analyst',
+        'footer-loc':  'Cali, Colombia · Available Remote LATAM / AU / US',
+      }
+    };
+
+    /* Typing roles per language */
+    const rolesES = ['Junior Penetration Tester','SOC Analyst','Ethical Hacker','Cybersecurity Enthusiast','Digital Forensics Analyst'];
+    const rolesEN = ['Junior Penetration Tester','SOC Analyst','Ethical Hacker','Cybersecurity Enthusiast','Digital Forensics Analyst'];
+
+    function applyLanguage(lang) {
+      /* Text elements */
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.dataset.i18n;
+        if (translations[lang][key] !== undefined)
+          el.innerHTML = translations[lang][key];
+      });
+      /* Placeholders */
+      document.querySelectorAll('[data-i18n-ph]').forEach(el => {
+        const key = el.dataset.i18nPh;
+        if (translations[lang][key] !== undefined)
+          el.placeholder = translations[lang][key];
+      });
+      /* Toggle button label */
+      const btn = document.getElementById('lang-toggle');
+      btn.textContent = lang === 'es' ? '🇺🇸 EN' : '🇨🇴 ES';
+      /* html lang attribute */
+      document.documentElement.lang = lang === 'es' ? 'es' : 'en';
+      currentLang = lang;
+      /* Persist */
+      try { localStorage.setItem('portfolio-lang', lang); } catch(e){}
+    }
+
+    function toggleLang() {
+      applyLanguage(currentLang === 'es' ? 'en' : 'es');
+    }
+
+    /* Init: restore saved preference */
+    (function(){
+      let saved = 'es';
+      try { saved = localStorage.getItem('portfolio-lang') || 'es'; } catch(e){}
+      if (saved !== 'es') applyLanguage(saved);
+    })();
+
   </script>
 
 </body>
