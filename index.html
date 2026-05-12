@@ -1361,7 +1361,7 @@
         <li><a href="#tryhackme" data-i18n="nav-thm">TryHackMe</a></li>
         <li><a href="#contact" data-i18n="nav-contact">Contacto</a></li>
         <li>
-          <a href="Luis_Trujillo_CV_Colombia_2026.pdf" target="_blank" class="btn btn-primary nav-cta" id="download-cv">
+          <a href="Luis_Trujillo_CV_Spanish.pdf" download target="_blank" class="btn btn-primary nav-cta" id="download-cv">
             <i class="fas fa-download"></i> <span data-i18n="btn-cv">Descargar CV</span>
           </a>
         </li>
@@ -2179,7 +2179,7 @@
           </div>
 
           <div style="margin-top:28px;">
-            <a href="Luis_Trujillo_CV_Colombia_2026.pdf" target="_blank" class="btn btn-primary" id="download-cv-2">
+            <a href="Luis_Trujillo_CV_Spanish.pdf" download target="_blank" class="btn btn-primary" id="download-cv-2">
               <i class="fas fa-download"></i> <span data-i18n="btn-cv">Descargar CV</span>
             </a>
           </div>
@@ -2667,11 +2667,29 @@
       });
     }
 
-    /* ── Download CV buttons (placeholder) ── */
+    /* ── Download CV buttons — language-aware ── */
+    const CV_FILES = {
+      es: 'Luis_Trujillo_CV_Spanish.pdf',
+      en: 'Luis_Trujillo_CV_English.pdf'
+    };
+    function updateCVLinks() {
+      const file = CV_FILES[currentLang] || CV_FILES.es;
+      document.querySelectorAll('#download-cv, #download-cv-2').forEach(btn => {
+        btn.href = file;
+        btn.setAttribute('download', file);
+      });
+    }
     document.querySelectorAll('#download-cv, #download-cv-2').forEach(btn => {
       btn.addEventListener('click', e => {
         e.preventDefault();
-        window.open('Luis_Trujillo_CV_Colombia_2026.pdf', '_blank');
+        const file = CV_FILES[currentLang] || CV_FILES.es;
+        const a = document.createElement('a');
+        a.href = file;
+        a.download = file;
+        a.target = '_blank';
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
       });
     });
 
